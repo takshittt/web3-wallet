@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "target": "es2023",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "module": "esnext",
+    "types": ["vite/client", "chrome"],
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* Linting */
+    "noUnusedLocals": false,
+    "noUnusedParameters": true,
+    "erasableSyntaxOnly": false,
+    "noFallthroughCasesInSwitch": true,
+    "paths": {
+      "@web3-wallet/ui": ["../../packages/ui/src/index.ts"],
+      "@web3-wallet/ui/*": ["../../packages/ui/src/*"],
+      "@web3-wallet/wallet-core": ["../../packages/wallet-core/src/index.ts"],
+      "@web3-wallet/wallet-core/*": ["../../packages/wallet-core/src/*"],
+      "viem": ["../../packages/wallet-core/node_modules/viem/_types/index.d.ts"],
+      "viem/chains": ["../../packages/wallet-core/node_modules/viem/_types/chains/index.d.ts"],
+      "viem/accounts": ["../../packages/wallet-core/node_modules/viem/_types/accounts/index.d.ts"]
+    }
+  },
+  "include": ["src", "../../packages/ui/src", "../../packages/wallet-core/src"],
+  "exclude": ["../../packages/wallet-core/node_modules"]
+}
